@@ -1,0 +1,101 @@
+{
+  "command": [
+    "scripts/phase20_zeroshot.py",
+    "test"
+  ],
+  "chosen": "weather",
+  "scores": {
+    "weather": {
+      "accuracy": 0.6578947368421053,
+      "macro_f1": 0.6569758181143232,
+      "per_class": {
+        "rain": {
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666,
+          "support": 30
+        },
+        "fog": {
+          "precision": 0.6031746031746031,
+          "recall": 0.95,
+          "f1": 0.7378640776699029,
+          "support": 40
+        },
+        "clear": {
+          "precision": 1.0,
+          "recall": 0.4411764705882353,
+          "f1": 0.6122448979591837,
+          "support": 34
+        },
+        "cloudy": {
+          "precision": 0.7916666666666666,
+          "recall": 0.3392857142857143,
+          "f1": 0.475,
+          "support": 56
+        },
+        "snow": {
+          "precision": 0.8214285714285714,
+          "recall": 0.7666666666666667,
+          "f1": 0.7931034482758621,
+          "support": 30
+        }
+      },
+      "confusion_rows_true": [
+        [
+          30,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          38,
+          0,
+          0,
+          2
+        ],
+        [
+          8,
+          5,
+          15,
+          5,
+          1
+        ],
+        [
+          22,
+          13,
+          0,
+          19,
+          2
+        ],
+        [
+          0,
+          7,
+          0,
+          0,
+          23
+        ]
+      ]
+    }
+  },
+  "environment": {
+    "python": "3.12.3",
+    "os": "Linux-6.8.0-147-generic-x86_64-with-glibc2.39",
+    "cpu": "AMD Ryzen 5 3500U with Radeon Vega Mobile Gfx",
+    "gpu": null,
+    "cuda": null,
+    "packages": {
+      "torch": "2.15.0+cpu",
+      "open_clip_torch": "4.2.1",
+      "numpy": "2.5.4",
+      "pillow": "13.0.0",
+      "safetensors": "0.8.0"
+    }
+  },
+  "hashes": {
+    "manifest": "06f7b1453d2e9333a882c017bceb6a1886aa874d74a9117107b4e2863e88abe5",
+    "weights": "825ee22f574a250200c9f4a1ca02f2416643251b795f80c38ba1da61c1aa40df",
+    "script": "0ad8247b231d5d432671c823469e4a2cdda8bfe23c19730af8f1f33aed1a3ef7"
+  }
+}

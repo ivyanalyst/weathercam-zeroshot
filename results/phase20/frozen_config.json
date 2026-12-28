@@ -1,0 +1,48 @@
+{
+  "model": "PE-Core-B-16",
+  "prompt_set": "weather",
+  "prompts": {
+    "plain": [
+      "a photo of rain.",
+      "a photo of fog.",
+      "a photo of a clear sky.",
+      "a photo of a cloudy sky.",
+      "a photo of snow."
+    ],
+    "weather": [
+      "a photo taken in rainy weather.",
+      "a photo taken in foggy weather.",
+      "a photo taken in clear weather.",
+      "a photo taken in cloudy weather.",
+      "a photo taken in snowy weather."
+    ],
+    "rules": [
+      "a scene with rain actively falling.",
+      "a scene where fog or mist reduces visibility.",
+      "a sunny scene with blue sky.",
+      "a scene under a sky mostly covered by clouds.",
+      "a scene with falling snow or ground covered in snow."
+    ]
+  },
+  "selection": "val macro-F1, then accuracy",
+  "seed": 0,
+  "preprocess": {
+    "image_mean": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "image_std": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "image_resize_mode": "squash",
+    "image_interpolation": "bilinear"
+  },
+  "hashes": {
+    "manifest": "06f7b1453d2e9333a882c017bceb6a1886aa874d74a9117107b4e2863e88abe5",
+    "weights": "825ee22f574a250200c9f4a1ca02f2416643251b795f80c38ba1da61c1aa40df",
+    "script": "0ad8247b231d5d432671c823469e4a2cdda8bfe23c19730af8f1f33aed1a3ef7"
+  }
+}
