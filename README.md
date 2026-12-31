@@ -1,5 +1,12 @@
 # Case study: zero-shot weather classification
 
+**Status:** local portfolio demo. Not commercially validated or cleared.
+
+**Correction:** some images do not meet the dataset card's exclusion rules.
+See docs/phase23/ERRATUM.md.
+
+More: docs/phase23/ (weights, failure analysis, reliability, architecture).
+
 **Task:** label images as rain, fog, clear, cloudy or snow without training.
 
 **Approach:** PE-Core-B-16. Prompts chosen on 127 validation images,
