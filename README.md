@@ -5,7 +5,7 @@
 **Correction:** some images do not meet the dataset card's exclusion rules.
 See docs/phase23/ERRATUM.md.
 
-More: docs/phase23/ (weights, failure analysis, reliability, architecture).
+More: docs/phase23/ (weights, failure analysis, reliability, architecture, prompts).
 
 **Task:** label images as rain, fog, clear, cloudy or snow without training.
 
