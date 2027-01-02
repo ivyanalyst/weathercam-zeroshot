@@ -32,3 +32,9 @@ the manifest. Versions and hardware are in results/phase20/test.json.
 
 The test set was already scored. To rerun it, move results/phase20/test.json
 elsewhere first; this repeats the evaluation and is not a new held-out test.
+
+## Rights
+
+© 2026 Ivy To. Code and text are shared for portfolio review; all rights
+reserved. Contact me before reusing them. Dataset images, model weights and
+third-party software keep their own licences (dataset and weights: see docs/).
